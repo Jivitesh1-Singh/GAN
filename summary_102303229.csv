@@ -1,0 +1,2 @@
+roll_number,a_r,b_r,real_samples,generated_samples,real_mean,real_std,gen_mean,gen_std,epochs,batch_size,noise_dim
+102303229,0.0,1.5,419509,50000,-1.3967220979793638e-07,0.9999999403953552,-0.25476211309432983,0.8885077238082886,1500,256,16
